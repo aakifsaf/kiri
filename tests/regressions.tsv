@@ -745,3 +745,6 @@ crates/kiri/src/main.rs::missing_window_binary_guides_kiri_ui_install	#532	kiri 
 machine-existing-user	#1214	kiri machine create --image renamed an image user that already had the host uid to the host user and moved its home into the homes folder, so a machine brought over from OrbStack lost its user and home
 crates/kiri/src/machine.rs::shell_user_runs_as_whoever_the_machine_has_with_its_home	#1214	kiri machine shell ran as the host user name with HOME in the homes folder, not as the image user the machine kept with its own home
 tests/ui/detail-terminal-focus.js	#1344	pressing Tab or Shift+Tab in a container's Terminal prompt moved focus out of #term-in to the search box and other controls
+crates/kiri/src/daemon/api.rs::save_filters_by_platform_and_reports_api_1_48	#1322	daemon advertised API 1.47 and GET /images/get ignored platform, rejecting docker save --platform
+save-platform	#1322	docker save --platform failed against Kiri because API_VERSION was 1.47 and /images/get did not filter by platform
+save-platform-mismatch	#1322	docker save --platform for a non-matching platform must fail instead of returning another platform's image
